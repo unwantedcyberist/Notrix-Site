@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NOTRIX Security</title>
+<meta name="description" content="NOTRIX Security: web uygulama sızma testi, ağ güvenliği testi ve saldırı tespit sistemi kurulumu.">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100,400;100,500;125,600;125,700&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#2d6cff;--red:#e5252a;--bt:#6a9bff;--rt:#ff6a6e;--ink:#e9edf3;--mute:#9ba5b4;--line:#1c212b}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:#000}
+body{background:#000;color:var(--ink);font:400 17px/1.6 "Archivo",system-ui,sans-serif}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--bt);outline-offset:3px}
+.wrap{max-width:980px;margin:0 auto;padding:0 22px}
+nav{display:flex;justify-content:flex-end;gap:24px;padding:22px 0;font-size:15px}
+nav a{color:var(--mute);text-decoration:none}
+nav a:hover{color:var(--ink)}
+.hero{padding-bottom:72px}
+.hero img{display:block;width:100%;max-width:620px;height:auto;margin-left:-4%}
+.intro{font-stretch:125%;font-weight:600;font-size:clamp(24px,4.6vw,38px);line-height:1.2;max-width:22ch;margin-top:28px}
+section{padding:72px 0;border-top:1px solid var(--line)}
+h2{font-stretch:125%;font-weight:700;font-size:clamp(24px,4vw,32px);margin-bottom:14px}
+.lead{color:var(--mute);max-width:60ch}
+.cols{display:grid;gap:40px;margin-top:40px}
+@media(min-width:800px){.cols{grid-template-columns:1fr 1fr;gap:56px}}
+.col{border-top:4px solid var(--blue);padding-top:18px}
+.col.r{border-color:var(--red)}
+.col h3{font-stretch:125%;font-weight:700;font-size:22px;color:var(--bt)}
+.col.r h3{color:var(--rt)}
+.col>p{color:var(--mute);margin:6px 0 14px;font-size:15.5px}
+.col ul{list-style:none}
+.col li{padding:16px 0;border-top:1px solid var(--line)}
+.col li b{display:block;font-weight:500;margin-bottom:2px}
+.col li span{color:var(--mute);font-size:15.5px}
+.note{margin-top:36px;color:var(--mute);max-width:60ch;font-size:15.5px}
+.rows{list-style:none;margin-top:30px}
+.rows li{display:grid;gap:4px;padding:18px 0;border-top:1px solid var(--line)}
+@media(min-width:700px){.rows li{grid-template-columns:240px 1fr 130px;gap:24px;align-items:baseline}}
+.rows b{font-weight:500}
+.rows span{color:var(--mute);font-size:15.5px}
+.rows em{font-style:normal;font-size:14px;color:var(--mute)}
+.mail{display:inline-block;margin-top:22px;font-stretch:125%;font-weight:600;font-size:clamp(18px,4vw,26px);text-decoration:none;border-bottom:3px solid var(--red)}
+.links{margin-top:26px;display:flex;gap:24px;flex-wrap:wrap;color:var(--mute)}
+.links a:hover{color:var(--ink)}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--mute);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+</style>
+</head>
+<body>
+<header class="wrap hero">
+<nav><a href="#hizmetler">Hizmetler</a><a href="#projeler">Projeler</a><a href="#hakkimizda">Hakkımızda</a><a href="#iletisim">İletişim</a></nav>
+<img src="logo.png" alt="NOTRIX Security" width="1100" height="350">
+<p class="intro">Sistemlerinize saldırgan gibi bakıyor, savunmayı ona göre kuruyoruz.</p>
+</header>
+
+<main>
+<section id="hizmetler"><div class="wrap">
+<h2>Hizmetler</h2>
+<p class="lead">İki taraftan çalışırız. Logodaki X'in mavi yarısı savunmayı, kırmızı yarısı sızma testini anlatır.</p>
+<div class="cols">
+<div class="col">
+<h3>Savunma</h3>
+<p>Saldırı olmadan fark etmek ve kapıları baştan kapatmak.</p>
+<ul>
+<li><b>Saldırı tespit sistemi kurulumu</b><span>Suricata ile ağ trafiğini izler, şüpheli hareketi size bildiririz.</span></li>
+<li><b>Anlık bildirim</b><span>Uyarılar Telegram'a düşer, yapay zekâ ile kısa özet halinde gelir.</span></li>
+<li><b>WordPress sertleştirme</b><span>Eklenti, tema ve sunucu ayarlarını inceler, açıkları kapatırız.</span></li>
+</ul>
+</div>
+<div class="col r">
+<h3>Sızma testi</h3>
+<p>Saldırgan bulmadan önce zayıf noktaları biz buluruz.</p>
+<ul>
+<li><b>Web uygulama sızma testi</b><span>Giriş, yetkilendirme, enjeksiyon ve iş mantığı açıkları elle test edilir.</span></li>
+<li><b>Ağ ve altyapı sızma testi</b><span>Açık servisleri keşfeder, yanlış yapılandırmaları ve zayıf noktaları buluruz.</span></li>
+<li><b>Rapor</b><span>Her bulgu için etki ve çözüm önerisi yazılı olarak teslim edilir.</span></li>
+</ul>
+</div>
+</div>
+<p class="note">Teste başlamadan önce kapsamı ve izni yazılı olarak netleştiririz.</p>
+</div></section>
+
+<section id="projeler"><div class="wrap">
+<h2>Projeler</h2>
+<ul class="rows">
+<li><b>Cyber Zone Group</b><span>Masqot forumunda Türkçe siber güvenlik haberleri ve topluluk.</span><em>Yayında</em></li>
+<li><b>Ağ savunma sistemi</b><span>Suricata uyarılarını yapay zekâ ile özetleyip Telegram'a gönderir.</span><em>Kullanımda</em></li>
+<li><b>Red team uygulaması</b><span>Zafiyet değerlendirmesini yapay zekâ ile hızlandıran bir araç.</span><em>Geliştiriliyor</em></li>
+<li><b>Güvenlik işletim sistemi</b><span>Debian tabanlı, gizliliği öne çıkaran özel bir dağıtım.</span><em>Geliştiriliyor</em></li>
+</ul>
+</div></section>
+
+<section id="hakkimizda"><div class="wrap">
+<h2>Hakkımızda</h2>
+<p class="lead">NOTRIX Security'yi Fatih İzgezer kurdu. Çalışma alanımız saldırgan bakış açısıyla güvenlik: web uygulama sızma testi ve ağ gözlemi. NOTRIX adı Network Observation, Threat Response &amp; Intrusion eXamination ifadesinin kısaltmasıdır.</p>
+</div></section>
+
+<section id="iletisim"><div class="wrap">
+<h2>İletişim</h2>
+<p class="lead">Test edilmesini istediğiniz sistemi ve hedefinizi kısaca yazın, size dönüş yapalım.</p>
+<a class="mail" href="mailto:notrixsecurity@proton.me">notrixsecurity@proton.me</a>
+<div class="links">
+<a href="https://tr.linkedin.com/in/fatih-izgezer-5760553b1" rel="noopener">LinkedIn</a>
+<a href="https://masqot.co" rel="noopener">Masqot: Cyber Zone Group</a>
+</div>
+</div></section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 NOTRIX Security</span><span>Güvenliğiniz, önceliğimiz.</span></div></footer>
+</body>
+</html>
