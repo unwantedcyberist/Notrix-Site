@@ -17,7 +17,7 @@ body{background:#000;color:var(--ink);font:400 17px/1.6 "Archivo",system-ui,sans
 a{color:inherit}
 :focus-visible{outline:2px solid var(--bt);outline-offset:3px}
 .wrap{max-width:980px;margin:0 auto;padding:0 22px}
-nav{display:flex;justify-content:flex-end;gap:24px;padding:22px 0;font-size:15px}
+nav{display:flex;justify-content:flex-end;flex-wrap:wrap;gap:8px 22px;padding:22px 0;font-size:15px}
 nav a{color:var(--mute);text-decoration:none}
 nav a:hover{color:var(--ink)}
 .hero{padding-bottom:72px}
@@ -47,13 +47,14 @@ h2{font-stretch:125%;font-weight:700;font-size:clamp(24px,4vw,32px);margin-botto
 .mail{display:inline-block;margin-top:22px;font-stretch:125%;font-weight:600;font-size:clamp(18px,4vw,26px);text-decoration:none;border-bottom:3px solid var(--red)}
 .links{margin-top:26px;display:flex;gap:24px;flex-wrap:wrap;color:var(--mute)}
 .links a:hover{color:var(--ink)}
+.pname{display:block;margin-top:22px;font-stretch:125%;font-weight:600;font-size:22px}
 footer{border-top:1px solid var(--line);padding:28px 0;color:var(--mute);font-size:14px}
 footer .wrap{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
 </style>
 </head>
 <body>
 <header class="wrap hero">
-<nav><a href="#hizmetler">Hizmetler</a><a href="#projeler">Projeler</a><a href="#hakkimizda">Hakkımızda</a><a href="#iletisim">İletişim</a></nav>
+<nav><a href="#hizmetler">Hizmetler</a><a href="#projeler">Projeler</a><a href="#hakkimizda">Hakkımızda</a><a href="#iletisim">İletişim</a><a href="#partner">Partner</a></nav>
 <img src="logo.png" alt="NOTRIX Security" width="1100" height="350">
 <p class="intro">Sistemlerinize saldırgan gibi bakıyor, savunmayı ona göre kuruyoruz.</p>
 </header>
@@ -68,7 +69,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
 <p>Saldırı olmadan fark etmek ve kapıları baştan kapatmak.</p>
 <ul>
 <li><b>Saldırı tespit sistemi kurulumu</b><span>Rust ile yazdığımız IDS/IPS sistemimiz ağ trafiğini izler, şüpheli hareketi size bildiririz.</span></li>
-<li><b>Anlık bildirim</b><span>Uyarılar Mail 'e düşer, yapay zekâ ile kısa özet halinde gelir.</span></li>
+<li><b>Anlık bildirim</b><span>Uyarılar Mail'e düşer, yapay zekâ ile kısa özet halinde gelir.</span></li>
 <li><b>WordPress sertleştirme</b><span>Eklenti, tema ve sunucu ayarlarını inceler, açıkları kapatırız.</span></li>
 </ul>
 </div>
@@ -105,8 +106,17 @@ footer .wrap{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
 <p class="lead">Test edilmesini istediğiniz sistemi ve hedefinizi kısaca yazın, size dönüş yapalım.</p>
 <a class="mail" href="mailto:notrixsecurity@proton.me">notrixsecurity@proton.me</a>
 <div class="links">
-<a href="https://tr.linkedin.com/in/fatih-izgezer-5760553b1" rel="noopener">LinkedIn</a>
-<a href="https://masqot.co" rel="noopener">Masqot: Cyber Zone Group</a>
+<a href="https://www.linkedin.com/company/notri%CC%87x-security/" rel="noopener">LinkedIn</a>
+<a href="https://www.instagram.com/notrix.security" rel="noopener">Instagram</a>
+</div>
+</div></section>
+
+<section id="partner"><div class="wrap">
+<h2>Partner şirket</h2>
+<span class="pname">Cyber Zone Group</span>
+<div class="links">
+<a href="https://www.instagram.com/cyberzonegroup" rel="noopener">Instagram</a>
+<a href="https://www.masqot.co/topluluklar/0bce21f9-c8ab-53b5-1a83-3d6076727c90" rel="noopener">Masqot</a>
 </div>
 </div></section>
 </main>
